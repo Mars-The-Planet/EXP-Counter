@@ -21,7 +21,7 @@ public abstract class MixinMinecraft implements ContextualBar {
     @Shadow @Final private Minecraft minecraft;
 
     @Inject(method = "extractBackground", at = @At("RETURN"))
-    public void renderExperienceBar(GuiGraphicsExtractor guiGraphics, DeltaTracker deltaTracker, CallbackInfo ci) {
+    public void renderExperienceBar(GuiGraphicsExtractor guiGraphics, CallbackInfo ci) {
         LocalPlayer localPlayer = this.minecraft.player;
         Font font = this.minecraft.font;
 
