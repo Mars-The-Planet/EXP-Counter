@@ -1,7 +1,6 @@
 package com.mars.expcounter.mixin;
 
 import com.mars.expcounter.ExpCounterConfig;
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
@@ -17,7 +16,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(ExperienceBar.class)
-public abstract class MixinMinecraft implements ContextualBar {
+public abstract class ExperienceBarMixin implements ContextualBar {
     @Shadow @Final private Minecraft minecraft;
 
     @Inject(method = "extractBackground", at = @At("RETURN"))
