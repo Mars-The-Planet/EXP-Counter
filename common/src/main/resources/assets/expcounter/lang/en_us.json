@@ -1,5 +1,6 @@
 {
   "expcounter.deimosconfig.title": "EXP Counter Config",
+  "expcounter.deimosconfig.render_on_top_of_locator_bar": "Render EXP counters on top of locator bar",
   "expcounter.deimosconfig.show_next_level": "Show how much more xp until next level",
   "expcounter.deimosconfig.show_total": "Show total amount of xp",
   "expcounter.deimosconfig.color_next_level": "Color of the counter of exp until next level in decimal",

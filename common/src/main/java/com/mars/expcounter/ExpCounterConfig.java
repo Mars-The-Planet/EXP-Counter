@@ -3,6 +3,7 @@ package com.mars.expcounter;
 import com.mars.deimos.config.DeimosConfig;
 
 public class ExpCounterConfig extends DeimosConfig {
+    @Entry public static boolean render_on_top_of_locator_bar = true;
     @Entry public static boolean show_next_level = true;
     @Entry public static boolean show_total = true;
     @Entry public static int color_next_level = 16776960;
